@@ -4,7 +4,7 @@
 </h1>
 
 <p align="center">
-  <img src="DifferencebetweenaFullStackDeveloperandaSoftwareEngineer-7.gif" alt="Coding GIF" width="100%" />
+  <img src="clawd.gif" alt="Coding GIF" width="70%" />
 </p>
 
 # 💫 About Me:
