@@ -4,7 +4,7 @@
 </h1>
 
 <p align="center">
-  <img src="clawd.gif" alt="Coding GIF" width="70%" />
+  <img src="clawd.gif" alt="Coding GIF" width="50%" />
 </p>
 
 # 💫 About Me:
