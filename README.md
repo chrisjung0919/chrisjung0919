@@ -3,7 +3,7 @@
   <br>
 </h1>
 
-<p align="center">
+<p>
   <img src="clawd.gif" alt="Coding GIF" width="50%" />
 </p>
 
